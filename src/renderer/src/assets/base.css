@@ -1,0 +1,18 @@
+/* src/renderer/src/assets/main.css */
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  
+  /* สำคัญ 1: ทำให้พื้นหลังใส */
+  background-color: transparent !important;
+  background: transparent !important;
+
+  /* สำคัญ 2: สั่งให้เมาส์คลิกทะลุพื้นที่ว่างๆ ทั้งหมด */
+  pointer-events: none;
+  
+  /* ป้องกันไม่ให้ user ลากคลุม (Highlight) ข้อความในที่ว่าง */
+  user-select: none;
+}
